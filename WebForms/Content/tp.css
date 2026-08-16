@@ -1,0 +1,240 @@
+﻿/* ============================================================
+   Estilos del Trabajo Práctico - Web Forms
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px 48px;
+    font-family: "Segoe UI", -apple-system, Roboto, Arial, sans-serif;
+    background: linear-gradient(160deg, #eef2f7 0%, #dde6f2 100%);
+    background-attachment: fixed;
+    color: #23303f;
+    line-height: 1.55;
+}
+
+.contenedor {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* ---------- Encabezado ---------- */
+
+.encabezado {
+    padding: 36px 0 20px;
+    text-align: center;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 650;
+    letter-spacing: -0.4px;
+    color: #16233a;
+}
+
+.encabezado p {
+    margin: 6px 0 0;
+    color: #5c6b7f;
+    font-size: 15px;
+}
+
+/* ---------- Navegación entre ejercicios ---------- */
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.menu a {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #d3dded;
+    color: #40506a;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.15s ease;
+}
+
+.menu a:hover {
+    border-color: #3f6fd8;
+    color: #3f6fd8;
+}
+
+.menu a.activo {
+    background: #3f6fd8;
+    border-color: #3f6fd8;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ---------- Tarjeta ---------- */
+
+.tarjeta {
+    background: #ffffff;
+    border: 1px solid #e2e9f3;
+    border-radius: 14px;
+    padding: 28px 30px;
+    box-shadow: 0 4px 20px rgba(30, 50, 90, 0.07);
+}
+
+/* ---------- Campos de texto ---------- */
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3b4a5f;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 11px 13px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #23303f;
+    background: #fbfcfe;
+    border: 1px solid #cfdae9;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #3f6fd8;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(63, 111, 216, 0.15);
+}
+
+/* ---------- Botón ---------- */
+
+input[type="submit"] {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 11px 26px;
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 600;
+    color: #ffffff;
+    background: #3f6fd8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+}
+
+input[type="submit"]:hover {
+    background: #3560c4;
+}
+
+input[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+/* ---------- Mensaje de resultado ---------- */
+
+.resultado {
+    display: block;
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border-left: 4px solid #94a3b8;
+    background: #f1f5f9;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.resultado.ok {
+    border-left-color: #17a673;
+    background: #e8f8f1;
+    color: #10704f;
+}
+
+.resultado.error {
+    border-left-color: #dc4a4a;
+    background: #fdedec;
+    color: #a32d2d;
+}
+
+/* ---------- Preguntas del examen ---------- */
+
+.pregunta {
+    padding: 18px 0;
+    border-bottom: 1px solid #edf1f7;
+}
+
+.pregunta:first-of-type {
+    padding-top: 0;
+}
+
+.pregunta:last-of-type {
+    border-bottom: none;
+}
+
+.pregunta h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e2b3d;
+}
+
+.pregunta .numero {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+    line-height: 26px;
+    text-align: center;
+    font-size: 13px;
+    border-radius: 50%;
+    background: #e8eefb;
+    color: #3f6fd8;
+}
+
+/* ---------- Opciones (RadioButton) ---------- */
+
+.opcion {
+    display: block;
+    margin-bottom: 4px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.12s ease;
+}
+
+.opcion:hover {
+    background: #f4f7fc;
+}
+
+.opcion input[type="radio"] {
+    margin-right: 9px;
+    accent-color: #3f6fd8;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.opcion label {
+    font-size: 15px;
+    color: #3b4a5f;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* ---------- Pie ---------- */
+
+.acciones {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #edf1f7;
+}
